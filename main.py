@@ -1,6 +1,7 @@
 """Write the winning one-line late excuse to /output/entry.txt.
 
 Final line verified against fresh challengers and variants; kept unchanged.
+MIT licensed.
 """
 
 import os
